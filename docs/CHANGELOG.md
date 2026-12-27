@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- Require Typer 0.27.2 or later so the CLI can handle errors with `TyperException`.
+- Exclude tests for repository-only tools so pytest can collect the suite in the source distribution.
+
 ## [0.1.0] - 2026-10-28
 
 ### Added

@@ -1561,7 +1561,7 @@ requires-dist = [
     { name = "pydantic", specifier = ">=2.11,<3" },
     { name = "rfc8785", specifier = ">=0.1.4,<0.2" },
     { name = "rich", specifier = ">=13,<16" },
-    { name = "typer", specifier = ">=0.12,<1" },
+    { name = "typer", specifier = ">=0.27.2,<1" },
     { name = "uvicorn", specifier = ">=0.34,<1" },
 ]
 
